@@ -14,11 +14,8 @@ const path = require('path');
 const CONFIG = {
   ACCOUNTS: [
     'IncomeSharks',
-    'NealGardner_',
-    'fiaz1899',
     'KillaXBT',
     'DominicWaghorn',
-    'TruthTrumpPosts',
     'barcauniversal',
     'spectatorindex',
     'RafaelH117',
